@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-primary: hsl(24 25% 10%); /* Deep charcoal brown / espresso */
+  --color-accent: hsl(28 85% 45%); /* Saturated warm crust amber */
+  --color-accent-hover: hsl(20 85% 40%);
+  --color-bg-light: hsl(35 30% 96%); /* Cream paper base */
+  --color-bg-medium: hsl(35 25% 91%); /* Darker warm base for cards */
+  --color-text-main: hsl(24 20% 15%);
+  --color-text-muted: hsl(24 15% 40%);
+  
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Lora", serif;
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+  }
+  @media (max-width: 1920px) { html { font-size: 0.833333vw; } }
+  @media (max-width: 1440px) { html { font-size: 1.111111vw; } }
+  @media (max-width: 1024px) { html { font-size: 1.5625vw; } }
+  @media (max-width:  640px) { 
+    html { 
+      font-size: 14px; /* Establish safe static floor to protect legibility on standard mobile devices */
+    } 
+  }
+
+  body {
+    background-color: var(--color-bg-light);
+    color: var(--color-text-main);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Custom layout and animation helpers */
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.3; }
+}
+
+@keyframes spinSlow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); } /* Shift completely to ensure seamless integration with sibling track */
+}
+
+.glow-overlay {
+  animation: pulseGlow 8s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spinSlow 20s linear infinite;
+}
+
+.img-fallback {
+  background: linear-gradient(135deg, hsl(24 25% 20%) 0%, hsl(28 85% 25%) 100%);
+  min-height: 200px;
+  border-radius: 4px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-light);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
+
+/* Accessibility Focus Outline */
+*:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}

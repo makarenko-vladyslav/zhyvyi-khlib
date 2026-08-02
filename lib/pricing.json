@@ -1,0 +1,19 @@
+
+{
+  "basePricePerKg": 140,
+  "flourModifiers": {
+    "tartine": 1.0,
+    "rye": 1.15,
+    "borodino": 1.2,
+    "spelta": 1.4,
+    "seeded": 1.3
+  },
+  "subscriptionDiscounts": {
+    "single": 1.0,
+    "weekly": 0.85,
+    "biweekly": 0.9
+  },
+  "minKg": 1,
+  "maxKg": 25,
+  "currency": "UAH"
+}

@@ -1,0 +1,560 @@
+
+{
+  "defaultLocale": "uk",
+  "locales": {
+    "uk": {
+      "meta": {
+        "title": "Живий Хліб — Лабораторія Крафтового Хліба у Львові",
+        "description": "36-годинна холодна ферментація. Гідратація 82%. Випікання на поді за температури 240°C. Натуральне жорнове борошно без комерційних дріжджів."
+      },
+      "nav": {
+        "catalog": "Асортимент",
+        "process": "Технологія",
+        "standards": "Стандарти",
+        "faq": "FAQ Аналітика",
+        "contact": "Резервування"
+      },
+      "hero": {
+        "kicker": "Est. 2018 — ЛЬВІВ, ПЛОЩА РИНОК 12",
+        "headline_start": "36-годинна",
+        "headline_italic": "холодна ферментація.",
+        "headline_end": "82% гідратації.",
+        "subtitle": "Крафтовий хліб у Львові на спонтанних молочнокислих культурах Saccharomyces exiguus без додавання комерційних пресованих дріжджів. Стабільна біохімія та випікання на кам'яному поді при 240°C.",
+        "cta_primary": "Зарезервувати випік",
+        "cta_secondary": "Технологічний протокол →"
+      },
+      "stats": {
+        "kicker": "ФІЗИКА ТА ХІМІЯ КРАСТУ // ABOUT",
+        "title": "Технологічний вимір кожної буханки",
+        "pull_quote": "Тісто запам'ятовує дотик рук майстра, але дозріває виключно під контролем біотехнології.",
+        "lead": "Кожна партія нашого хліба супроводжується внутрішнім протоколом оцінки якості. Показники абсолютної кислотності та пористості реєструються за допомогою цифрових рН-метрів для досягнення стабільного гастрономічного профілю.",
+        "items": [
+          {"value": "36 год", "label": "Холодне дозрівання при +4°C"},
+          {"value": "82%", "label": "Рівень вологості тіста (гідратація)"},
+          {"value": "pH 3.8", "label": "Абсолютна кислотність м'якушки"},
+          {"value": "240°C", "label": "Температура випікання на поді"}
+        ]
+      },
+      "products": {
+        "kicker": "ТЕХНОЛОГІЧНІ КАРТИ ТА РЕЄСТР ЦІН",
+        "title": "Лабораторна лінійка випічки",
+        "subtitle": "Вироби випікаються з точним дотриманням відсотка вологості та вмісту висівок. Нижче наведено базові роздрібні ціни за одиницю (0.7 кг).",
+        "categories": {
+          "wheat": "ПШЕНИЧНА ГРУПА",
+          "rye": "ЖИТНЯ ГРУПА",
+          "special": "СПЕЦІАЛЬНИЙ ПОМОЛ"
+        },
+        "items": [
+          {
+            "id": "tartine",
+            "category": "wheat",
+            "name": "Пшеничний Тартин",
+            "price": "140",
+            "desc": "Склад: пшеничне жорнове борошно Т150, вода, сіль морська. Час ферментації: 36 годин. М'якушка з великою відкритою пористістю.",
+            "specs": "Гідратація: 82% · Кислотність: pH 4.1 · Борошно: Т150 жорнове",
+            "tag": "ПОПУЛЯРНИЙ ВИБІР"
+          },
+          {
+            "id": "rye",
+            "category": "rye",
+            "name": "Житній Делікатний",
+            "price": "161",
+            "desc": "Склад: житнє обдирне жорнове борошно, солод ферментований, кмин. Насичений темний колір м'якушки, глибокий пряний аромат.",
+            "specs": "Гідратація: 75% · Кислотність: pH 3.6 · Борошно: Житнє обдирне",
+            "tag": ""
+          },
+          {
+            "id": "borodino",
+            "category": "rye",
+            "name": "Бородинський Спецпомол",
+            "price": "168",
+            "desc": "Класична технологія заварювання солоду при 65°C. Насіння коріандру, житня спонтанна закваска.",
+            "specs": "Гідратація: 72% · Кислотність: pH 3.5 · Борошно: Житнє обойне",
+            "tag": "ТРАДИЦІЙНА КАРТА"
+          },
+          {
+            "id": "spelta",
+            "category": "special",
+            "name": "Стародавня Спельта",
+            "price": "196",
+            "desc": "Виготовлено зі 100% борошна дикої спельти. Низький глікемічний індекс, високий вміст білків та заліза.",
+            "specs": "Гідратація: 80% · Кислотність: pH 4.0 · Борошно: Спельта жорнова",
+            "tag": "ДИКЕ ЗЕРНО"
+          },
+          {
+            "id": "seeded",
+            "category": "special",
+            "name": "Львівський Насіннєвий",
+            "price": "182",
+            "desc": "Пшеничний хліб із додаванням 20% насіння льону, соняшнику та гарбуза, ферментованих у воді протягом 12 годин.",
+            "specs": "Гідратація: 84% · Кислотність: pH 4.2 · Насіння: ферментоване",
+            "tag": "СУПЕРФУД"
+          },
+          {
+            "id": "baguette",
+            "category": "wheat",
+            "name": "Багет Ржаний Рустик",
+            "price": "95",
+            "desc": "Французька класика на заквасці з додаванням 15% обдирного житнього борошна. Хрустка тонка скоринка.",
+            "specs": "Гідратація: 78% · Кислотність: pH 4.3 · Випікання: 18 хв",
+            "tag": ""
+          },
+          {
+            "id": "ciabatta",
+            "category": "wheat",
+            "name": "Чабатта Оливкова",
+            "price": "120",
+            "desc": "Традиційний італійський хліб із тривалим дозріванням. Додано в'ялені оливки сорту Каламата.",
+            "specs": "Гідратація: 86% · Кислотність: pH 4.4 · Оливки: 12%",
+            "tag": ""
+          },
+          {
+            "id": "brioche",
+            "category": "special",
+            "name": "Бріош на Заквасці",
+            "price": "175",
+            "desc": "Здобний хліб на спонтанній заквасці з додаванням натурального вершкового масла 82% жирності.",
+            "specs": "Гідратація: 55% · Масло: 35% · Яйця фермерські",
+            "tag": "ДЕЛИКАТЕС"
+          }
+        ]
+      },
+      "process": {
+        "kicker": "ХРОНОЛОГІЯ ВИЗРІВАННЯ",
+        "title": "Хронокарта 36-годинного життєвого циклу тіста",
+        "steps": [
+          {
+            "time": "08:00 — Крок 1",
+            "title": "Автоліз",
+            "desc": "Змішування жорнового борошна та підготовленої мінералізованої води без закваски на 60 хвилин для природного розщеплення ферментів."
+          },
+          {
+            "time": "09:00 — Крок 2",
+            "title": "Інокуляція закваски",
+            "desc": "Внесення 20% спонтанної закваски та початок первинного молочнокислого бродіння в термостатних ємностях."
+          },
+          {
+            "time": "10:30 — Крок 3",
+            "title": "Розбудова каркасу",
+            "desc": "Метод «Stretch and Fold». Чотири сесії ручного складання тіста кожні 30 хвилин для формування міцних глютенових зв'язків без пошкодження пористості."
+          },
+          {
+            "time": "14:00 — Крок 4",
+            "title": "Преформування",
+            "desc": "Поділ на тістові заготовки та делікатне округлення. Відпочинок на дубових столах протягом 40 хвилин."
+          },
+          {
+            "time": "15:00 — Крок 5",
+            "title": "Ретардація",
+            "desc": "Холодне дозрівання у плетених ротангових кошиках за температури +4°C протягом 24 годин. Уповільнення росту дріжджів при активному розмноженні молочнокислих бактерій."
+          },
+          {
+            "time": "07:00 — Крок 6",
+            "title": "Шоковий випік",
+            "desc": "Висаджування заготовок на кам'яний под печі при 240°C з миттєвою подачею високонасиченої сухої пари для карамелізації крохмалю та блиску скоринки."
+          }
+        ]
+      },
+      "trust": {
+        "kicker": "СЛОВО НАШИХ ГОСТЕЙ // КЛІЄНТСЬКИЙ ДОСВІД",
+        "title": "Стандарти, перевірені часом",
+        "quote": "«Хліб від цієї лабораторії — це справжня революція для мого травлення. Смак має унікальний горіховий відтінок завдяки жорновому борошну та холодній ретардації тіста.»",
+        "author": "Марія К.",
+        "descriptor": "постійна гостя з 2019 року",
+        "rating": "4.9 / 5.0 на основі 340 верифікованих відгуків у Google",
+        "items": [
+          {
+            "title": "Жорновий помол",
+            "desc": "Використовуємо лише борошно з цільного зерна, змеленого на кам'яних жорнах австрійського виробництва Waldner Biotech. Зберігаються зародок і висівки."
+          },
+          {
+            "title": "Артезіанська вода",
+            "desc": "Вода проходить 4 ступені фільтрації та зворотну мінералізацію для досягнення оптимального показника жорсткості 4.5 mEq/L."
+          },
+          {
+            "title": "Спонтанна біологія",
+            "desc": "Жодних комерційних дріжджів, ферментних прискорювачів чи стабілізаторів. Наша закваска живе безперервно з 2018 року."
+          }
+        ],
+        "testimonials": [
+          {
+            "quote": "«Завдяки тривалій ферментації я нарешті можу їсти хліб без жодного дискомфорту. Це біологічне диво у Львові.»",
+            "author": "Олександр В.",
+            "descriptor": "регулярний покупець з Сихова"
+          },
+          {
+            "quote": "«Тартин має неймовірну текстуру скоринки та вологу, еластичну пористість. Нічого подібного немає в жодному іншому місці.»",
+            "author": "Анна Л.",
+            "descriptor": "шеф-кухар гастробару"
+          },
+          {
+            "quote": "«Купую тут щотижня за передплатою. Повністю забула про промисловий хліб. Довіряю кожній технологічній карті.»",
+            "author": "Олена Д.",
+            "descriptor": "клієнтка підписки"
+          }
+        ]
+      },
+      "calculator": {
+        "kicker": "КОНФІГУРАТОР ЗАМОВЛЕННЯ",
+        "title": "Калькулятор вартості випічки",
+        "weight_label": "Загальна маса замовлення:",
+        "flour_label": "Сорт хліба за техкартою:",
+        "freq_label": "Регулярність постачання:",
+        "single_option": "Разове замовлення",
+        "weekly_option": "Тижнева підписка (-15%)",
+        "biweekly_option": "Двотижнева підписка (-10%)",
+        "result_label": "Орієнтовна вартість:",
+        "cta": "Сформувати замовлення"
+      },
+      "team": {
+        "kicker": "ТЕХНОЛОГИ ПРОЦЕСУ",
+        "title": "Хто керує біологією хліба",
+        "members": [
+          {
+            "name": "Михайло Данилюк",
+            "role": "Засновник та головний біотехнолог",
+            "bio": "Контролює біохімічні показники заквасок. Навчався у Сан-Франциско традиційному веденню культур кислого тіста."
+          },
+          {
+            "name": "Ольга Левицька",
+            "role": "Майстер подового випікання",
+            "bio": "Відповідає за гідротермічний режим печей та геометрію надрізів. Досвід роботи з подовим каменем — 9 років."
+          }
+        ]
+      },
+      "video": {
+        "kicker": "НАОЧНА АНАЛІТИКА",
+        "title": "Вивчіть внутрішню структуру хліба",
+        "desc": "Ми розробили унікальний стандарт пористості, де кожна бульбашка повітря захищена стабільними глютеновими стінками."
+      },
+      "faq": {
+        "kicker": "ПОШИРЕНІ ПИТАННЯ",
+        "title": "Технічна довідка про хліб",
+        "items": [
+          {
+            "q": "Чому хліб на заквасці легше засвоюється організмом?",
+            "a": "Під час 36-годинної ферментації молочнокислі бактерії практично повністю розщеплюють складні вуглеводи та складний білок глютен на прості амінокислоти. Фітинова кислота, що блокує засвоєння заліза та кальцію, руйнується на 90%."
+          },
+          {
+            "q": "Який термін збереження свіжості без консервантів?",
+            "a": "Завдяки високій природній кислотності (pH 3.8 - 4.1), хліб на заквасці стійкий до плісняви та черствіння. Пшеничні сорти зберігають оптимальну вологість м'якушки до 5 діб, житні — до 8 діб у паперовому пакуванні."
+          },
+          {
+            "q": "Чи містить ваш хліб термофільні дріжджі?",
+            "a": "Ні. Ми не використовуємо пресовані, сухі чи рідкі промислові дріжджі роду Saccharomyces cerevisiae. Бродіння відбувається за рахунок диких спонтанних мікроорганізмів, притаманних екологічно чистій оболонці зерна."
+          },
+          {
+            "q": "Як правильно зберігати крафтовий хліб?",
+            "a": "Ми рекомендуємо зберігати хліб зрізом донизу на дерев'яній дошці або у лляному мішку при кімнатній температурі. Заборонено зберігати у герметичних поліетиленових пакетах, це спричиняє швидке псування скоринки."
+          },
+          {
+            "q": "Який відсоток висівок у жорновому борошні Т150?",
+            "a": "Борошно Т150 є повністю цільнозерновим, тобто містить 100% вихідного зерна, включаючи висівки та зародок пшениці. Вміст мінеральних речовин у ньому становить близько 1.5%."
+          },
+          {
+            "q": "Як здійснюється зворотна мінералізація води?",
+            "a": "Після зворотного осмосу ми додаємо до води природні солі магнію та кальцію. Це дозволяє підтримувати жорсткість на рівні 4.5 mEq/L, що необхідно для ідеальної пружності клейковини тіста."
+          },
+          {
+            "q": "Чому кірка вашого хліба така товста та темна?",
+            "a": "Це результат карамелізації природних цукрів під впливом шокового випікання при 240°C з парою. Така скоринка є природним захисним бар'єром, який запечатує вологу всередині м'якушки."
+          },
+          {
+            "q": "Чи можна заморожувати хліб на заквасці?",
+            "a": "Так, хліб на заквасці чудово переносить заморожування. Попередньо наріжте його на скибочки, складіть у зіп-пакет. Розігрівайте у тостері або духовці при 180°C протягом декількох хвилин для повернення хрусту."
+          }
+        ]
+      },
+      "form": {
+        "kicker": "РЕЗЕРВУВАННЯ ВИРОБНИЧИХ ПОТУЖНОСТЕЙ",
+        "title": "Забронюйте свій хліб на ранок",
+        "desc": "Ферментація триває 36 годин, тому плануйте замовлення заздалегідь. Забронюйте партію щонайменше за 48 годин до бажаного часу отримання.",
+        "name": "Ваше ім'я",
+        "phone": "Контактний номер телефону",
+        "bread_type": "Бажаний хліб",
+        "weight": "Об'єм у кілограмах",
+        "date": "Бажана дата готовності",
+        "success": "Технологічне замовлення прийнято. Очікуйте дзвінка для погодження таймінгу випікання.",
+        "loading": "Запис даних до журналу виробництва...",
+        "submit": "Затвердити бронювання партії"
+      }
+    },
+    "en": {
+      "meta": {
+        "title": "Zhyvyi Khlib — Craft Sourdough Lab in Lviv",
+        "description": "36-hour cold fermentation. 82% hydration. Stone deck baking at 240°C. Organic stone-ground flour with zero commercial yeast."
+      },
+      "nav": {
+        "catalog": "Catalog",
+        "process": "Technology",
+        "standards": "Standards",
+        "faq": "FAQ Analytics",
+        "contact": "Reservation"
+      },
+      "hero": {
+        "kicker": "Est. 2018 — LVIV, PLOSHCHA RYNOK 12",
+        "headline_start": "36-hour",
+        "headline_italic": "cold fermentation.",
+        "headline_end": "82% hydration.",
+        "subtitle": "Artisanal bread in Lviv, made using spontaneous lactic acid cultures of Saccharomyces exiguus without industrial baker's yeast. Stable biochemistry, stone hearth baking at 240°C.",
+        "cta_primary": "Reserve Sourdough Batch",
+        "cta_secondary": "Tech Specification →"
+      },
+      "stats": {
+        "kicker": "CRUST PHYSICS & BIOCHEMISTRY // ABOUT",
+        "title": "Technological Dimensions of Every Loaf",
+        "pull_quote": "The dough remembers the hand of the baker, but it ripens solely under the supervision of biotechnology.",
+        "lead": "Each sourdough batch undergoes meticulous internal quality checks. Absolute acidity levels and crumb porosity indexes are logged via digital pH-meters to achieve a consistent gastronomic output.",
+        "items": [
+          {"value": "36 hrs", "label": "Cold fermentation at +4°C"},
+          {"value": "82%", "label": "Dough hydration level"},
+          {"value": "pH 3.8", "label": "Absolute crumb acidity index"},
+          {"value": "240°C", "label": "Stone hearth temperature"}
+        ]
+      },
+      "products": {
+        "kicker": "TECHNICAL SHEETS & PRICE REGISTER",
+        "title": "Laboratory Bread Assortment",
+        "subtitle": "Each loaf is baked strictly conforming to hydration metrics. Base retail pricing per unit (0.7 kg) is shown below.",
+        "categories": {
+          "wheat": "WHEAT GROUP",
+          "rye": "RYE GROUP",
+          "special": "SPECIAL MILL"
+        },
+        "items": [
+          {
+            "id": "tartine",
+            "category": "wheat",
+            "name": "Wheat Tartine",
+            "price": "140",
+            "desc": "Ingredients: stone-milled wheat flour T150, water, sea salt. Fermentation time: 36 hours. Open airy crumb structure.",
+            "specs": "Hydration: 82% · Acidity: pH 4.1 · Flour: T150 stone-ground",
+            "tag": "SIGNATURE BREAD"
+          },
+          {
+            "id": "rye",
+            "category": "rye",
+            "name": "Delicate Rye",
+            "price": "161",
+            "desc": "Ingredients: whole rye flour, fermented malt, caraway. Deep dark crumb profile, complex spice profile.",
+            "specs": "Hydration: 75% · Acidity: pH 3.6 · Flour: Whole rye",
+            "tag": ""
+          },
+          {
+            "id": "borodino",
+            "category": "rye",
+            "name": "Borodinsky Special",
+            "price": "168",
+            "desc": "Classical mash technology at 65°C. Coriander seeds, rye spontaneous sourdough culture.",
+            "specs": "Hydration: 72% · Acidity: pH 3.5 · Flour: Whole rye T115",
+            "tag": "HERITAGE RECIPE"
+          },
+          {
+            "id": "spelta",
+            "category": "special",
+            "name": "Ancient Spelt",
+            "price": "196",
+            "desc": "Baked from 100% wild spelt flour. Low glycemic index, high protein and iron concentrations.",
+            "specs": "Hydration: 80% · Acidity: pH 4.0 · Flour: Stone-milled spelt",
+            "tag": "WILD GRAIN"
+          },
+          {
+            "id": "seeded",
+            "category": "special",
+            "name": "Lviv Seeded Sourdough",
+            "price": "182",
+            "desc": "Wheat bread packed with 20% flax, sunflower, and pumpkin seeds pre-fermented in water for 12 hours.",
+            "specs": "Hydration: 84% · Acidity: pH 4.2 · Seeds: Fermented",
+            "tag": "SUPERFOOD"
+          },
+          {
+            "id": "baguette",
+            "category": "wheat",
+            "name": "Rustic Rye Baguette",
+            "price": "95",
+            "desc": "French classic sourdough with 15% dark rye flour. Thin, exceptionally crunchy outer crust.",
+            "specs": "Hydration: 78% · Acidity: pH 4.3 · Bake time: 18 min",
+            "tag": ""
+          },
+          {
+            "id": "ciabatta",
+            "category": "wheat",
+            "name": "Olive Ciabatta",
+            "price": "120",
+            "desc": "Traditional Italian bread with prolonged cold maturation. Infused with Kalamata olives.",
+            "specs": "Hydration: 86% · Acidity: pH 4.4 · Olives: 12%",
+            "tag": ""
+          },
+          {
+            "id": "brioche",
+            "category": "special",
+            "name": "Sourdough Brioche",
+            "price": "175",
+            "desc": "Rich, buttery pastry bread made with organic butter (82% fat) and wild yeast maturation.",
+            "specs": "Hydration: 55% · Butter: 35% · Farm eggs",
+            "tag": "DELICACY"
+          }
+        ]
+      },
+      "process": {
+        "kicker": "CHRONOLOGY OF MATURATION",
+        "title": "Chronocard of 36-hour dough lifespan",
+        "steps": [
+          {
+            "time": "08:00 — Step 1",
+            "title": "Autolyse",
+            "desc": "Mixing stone-ground flour and mineralized water without sourdough for 60 minutes to trigger natural amylase actions."
+          },
+          {
+            "time": "09:00 — Step 2",
+            "title": "Inoculation",
+            "desc": "Adding 20% of active spontaneous culture. Commencement of primary lactic acid fermentation."
+          },
+          {
+            "time": "10:30 — Step 3",
+            "title": "Gluten Development",
+            "desc": "Stretch and Fold protocol. Four hand-stretching sessions every 30 minutes to form a highly resilient gluten mesh."
+          },
+          {
+            "time": "14:00 — Step 4",
+            "title": "Preshape & Shape",
+            "desc": "Dividing and shaping dough pieces. 40 minutes rest on solid oak tables."
+          },
+          {
+            "time": "15:00 — Step 5",
+            "title": "Retardation",
+            "desc": "Cold proofing in wicker baskets at +4°C for 24 hours. Yeasts hibernate while lactic bacteria multiply."
+          },
+          {
+            "time": "07:00 — Step 6",
+            "title": "Thermal Shock",
+            "desc": "Loading loaves onto stone deck at 240°C with instant high-saturated dry steam injection to caramelize starch."
+          }
+        ]
+      },
+      "trust": {
+        "kicker": "GUEST SENTIMENT // CLIENT METRICS",
+        "title": "Time-Proven Sourdough Integrity",
+        "quote": "«Bread from this laboratory is an absolute gamechanger for my digestion. The crumb holds a unique nutty tone from the stone-milled grains and long cold retardation.»",
+        "author": "Mariia K.",
+        "descriptor": "Regular Guest since 2019",
+        "rating": "4.9 / 5.0 based on 340 verified Google reviews",
+        "items": [
+          {
+            "title": "Stone Milling",
+            "desc": "We mill organic whole grain using Waldner Biotech Austrian millstones, preserving wheatgerm and mineral-rich bran."
+          },
+          {
+            "title": "Artesian Water",
+            "desc": "Filtered through 4 stages and reverse-mineralized to ensure optimal dough water hardness of 4.5 mEq/L."
+          },
+          {
+            "title": "Spontaneous Microflora",
+            "desc": "No industrial yeast strain variants. Our wild yeast culture has been kept active uninterruptedly since 2018."
+          }
+        ],
+        "testimonials": [
+          {
+            "quote": "«Thanks to prolonged fermentation I can finally consume bread without any heavy symptoms. Biological masterpiece.»",
+            "author": "Oleksandr V.",
+            "descriptor": "Regular customer from Sykhiv"
+          },
+          {
+            "quote": "«The wheat tartine holds a legendary crust texture and deep, elastic crumb. Unmatched in Lviv.»",
+            "author": "Anna L.",
+            "descriptor": "Gastrobar Head Chef"
+          },
+          {
+            "quote": "«I buy here weekly via subscription. Entirely abandoned commercial bakeries. I trust their scientific approach.»",
+            "author": "Olena D.",
+            "descriptor": "Subscription client"
+          }
+        ]
+      },
+      "calculator": {
+        "kicker": "ORDER CONVERTER",
+        "title": "Bread Batch Cost Estimator",
+        "weight_label": "Total order weight:",
+        "flour_label": "Sourdough variety:",
+        "freq_label": "Delivery frequency:",
+        "single_option": "Single Purchase",
+        "weekly_option": "Weekly Subscription (-15%)",
+        "biweekly_option": "Bi-weekly Subscription (-10%)",
+        "result_label": "Estimated cost:",
+        "cta": "Proceed to Reservation"
+      },
+      "team": {
+        "kicker": "PROCESS ENGINEERS",
+        "title": "Who Controls the Biology of Crust",
+        "members": [
+          {
+            "name": "Mykhailo Danyliuk",
+            "role": "Founder & Chief Biotech Officer",
+            "bio": "Monitors pH and microbiological metrics. Studied wild yeast taxonomy and management in San Francisco."
+          },
+          {
+            "name": "Olha Levytska",
+            "role": "Head Baker",
+            "bio": "In charge of hydrothermal baking environments and dough cutting metrics. 9 years of stone hearth baking experience."
+          }
+        ]
+      },
+      "video": {
+        "kicker": "VISUAL ANALYTICS",
+        "title": "Explore the Internal Structure",
+        "desc": "We engineered a proprietary porosity index where each bubble is reinforced by elastic biological protein walls."
+      },
+      "faq": {
+        "kicker": "FAQ MATRIX",
+        "title": "Bread Science and Metrology",
+        "items": [
+          {
+            "q": "Why is sourdough bread more digestible?",
+            "a": "During 36-hour fermentation, wild bacteria pre-digest gluten proteins and phytic acid. This renders minerals highly bioavailable and reduces heavy digestive load."
+          },
+          {
+            "q": "How long does it stay fresh without preservatives?",
+            "a": "Due to a low crumb pH (3.8 - 4.1), sourdough prevents mold growth. It retains moisture and remains crumb-stable for up to 5 days."
+          },
+          {
+            "q": "Are there any industrial yeast strains inside?",
+            "a": "Zero. We do not use commercial dry or compressed yeast strains. We cultivate wild microflora native to organic grains."
+          },
+          {
+            "q": "What is the best way to store craft sourdough?",
+            "a": "Store face-down on a wooden breadboard or inside a linen bag. Do not seal inside plastic bags, which destroys crust crispness."
+          },
+          {
+            "q": "What is the extraction rate of T150 flour?",
+            "a": "T150 is a 100% whole grain flour, meaning it retains all bran, wheatgerm, and endosperm. Its mineral ash content is approximately 1.5%."
+          },
+          {
+            "q": "How is water reverse-mineralization done?",
+            "a": "Post reverse osmosis, we inject balanced magnesium and calcium salts. This guarantees a steady hardness index of 4.5 mEq/L, optimized for gluten."
+          },
+          {
+            "q": "Why is the crust so dark and thick?",
+            "a": "It's the natural caramelization of starches under high thermal shock at 240°C with wet steam. This crisp crust preserves moisture deep inside."
+          },
+          {
+            "q": "Can sourdough bread be frozen?",
+            "a": "Yes, sourdough bread freezes exceptionally well. Slice it first, pack in ziploc bags, and toast or reheat at 180°C for a fully restored crust."
+          }
+        ]
+      },
+      "form": {
+        "kicker": "CAPACITY RESERVATION",
+        "title": "Reserve Sourdough Batch Online",
+        "desc": "The 36-hour slow fermentation cycle dictates our production volumes. Please reserve your loaves at least 48 hours in advance.",
+        "name": "Your name",
+        "phone": "Contact phone number",
+        "bread_type": "Sourdough type",
+        "weight": "Required volume in kg",
+        "date": "Desired pickup date",
+        "success": "Tech reservation logged successfully. Our technologist will contact you to confirm pickup timing.",
+        "loading": "Writing to production database...",
+        "submit": "Confirm Sourdough Booking"
+      }
+    }
+  }
+}
